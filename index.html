@@ -3,23 +3,52 @@
 <head>
 <title>wiknonjr stack</title>
 <style>
-body{background:#0d1117;color:white;font-family:monospace;text-align:center;padding:50px;}
-h1{font-size:2.5em;}
-p{color:#888;font-size:1.2em;}
-a{color:#58a6ff;margin:10px;text-decoration:none;font-size:1.1em;}
-span{background:#21262d;padding:8px 15px;margin:5px;border-radius:5px;display:inline-block;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#0a0a0a;color:#fff;font-family:monospace;overflow-x:hidden;}
+.cursor{position:fixed;width:20px;height:20px;border:2px solid #58a6ff;border-radius:50%;pointer-events:none;transition:0.1s;z-index:999;}
+header{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+h1{font-size:3em;opacity:0;animation:fadeUp 1s forwards 0.3s;letter-spacing:5px;}
+.tagline{color:#58a6ff;font-size:1em;opacity:0;animation:fadeUp 1s forwards 0.6s;margin-top:10px;}
+.bio{color:#555;opacity:0;animation:fadeUp 1s forwards 0.9s;margin-top:5px;}
+.links{opacity:0;animation:fadeUp 1s forwards 1.2s;margin-top:20px;}
+.links a{color:#58a6ff;margin:0 10px;text-decoration:none;border:1px solid #58a6ff;padding:8px 16px;border-radius:3px;transition:0.3s;}
+.links a:hover{background:#58a6ff;color:#000;}
+section{padding:60px 20px;max-width:800px;margin:0 auto;}
+h2{color:#58a6ff;margin-bottom:20px;font-size:1.2em;letter-spacing:3px;}
+.stack{display:flex;flex-wrap:wrap;gap:10px;}
+.stack span{background:#111;border:1px solid #222;padding:10px 20px;border-radius:3px;transition:0.3s;}
+.stack span:hover{border-color:#58a6ff;color:#58a6ff;}
+.divider{border:none;border-top:1px solid #111;margin:20px 0;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
 </style>
 </head>
 <body>
-<h1>wiknonjr stack</h1>
-<p>i don't talk much. my code does.</p>
-<p>Just Tech, Just Vibes</p>
+<div class="cursor" id="cursor"></div>
+<header>
+<h1>WIKNONJR STACK</h1>
+<p class="tagline">// just tech, just vibes</p>
+<p class="bio">i don't talk much. my code does.</p>
+<div class="links">
 <a href="https://instagram.com/Wrldhatewiknon_">Instagram</a>
 <a href="https://x.com/Wiknonke">X/Twitter</a>
 <a href="https://github.com/wiknonjr-stack">GitHub</a>
-<h2>Tech Stack</h2>
+</div>
+</header>
+<hr class="divider">
+<section>
+<h2>// TECH STACK</h2>
+<div class="stack">
 <span>HTML5</span>
-<span>Python</span>
+<span>CSS3</span>
 <span>JavaScript</span>
+<span>Python</span>
+<span>Git</span>
+<span>GitHub</span>
+</div>
+</section>
+<script>
+const cursor=document.getElementById('cursor');
+document.addEventListener('mousemove',e=>{cursor.style.left=e.clientX-10+'px';cursor.style.top=e.clientY-10+'px';});
+</script>
 </body>
 </html>
